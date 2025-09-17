@@ -1,0 +1,24 @@
+{
+  "aries": {
+    "dateRange": "Mar 21 - Apr 19",
+    "weekly": {
+      "text": "This week focuses on growth. Opportunities arise mid-week.",
+      "sentiment": {
+        "love": 0.65,
+        "career": 0.7,
+        "health": 0.75
+      }
+    }
+  },
+  "taurus": {
+    "dateRange": "Apr 20 - May 20",
+    "weekly": {
+      "text": "Steady progress in your projects. Rest on the weekend.",
+      "sentiment": {
+        "love": 0.6,
+        "career": 0.68,
+        "health": 0.7
+      }
+    }
+  }
+}

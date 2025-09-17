@@ -1,0 +1,862 @@
+{
+  "compatibility": {
+    "aries_aries": {
+      "sign1": "Aries",
+      "sign2": "Aries",
+      "score": 90,
+      "description": "Aries with Aries share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared fire energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_taurus": {
+      "sign1": "Taurus",
+      "sign2": "Taurus",
+      "score": 91,
+      "description": "Taurus with Taurus share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared earth energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_gemini": {
+      "sign1": "Gemini",
+      "sign2": "Gemini",
+      "score": 94,
+      "description": "Gemini with Gemini share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared air energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_cancer": {
+      "sign1": "Cancer",
+      "sign2": "Cancer",
+      "score": 92,
+      "description": "Cancer with Cancer share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared water energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "leo_leo": {
+      "sign1": "Leo",
+      "sign2": "Leo",
+      "score": 88,
+      "description": "Leo with Leo share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared fire energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "virgo_virgo": {
+      "sign1": "Virgo",
+      "sign2": "Virgo",
+      "score": 90,
+      "description": "Virgo with Virgo share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared earth energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "libra_libra": {
+      "sign1": "Libra",
+      "sign2": "Libra",
+      "score": 93,
+      "description": "Libra with Libra share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared air energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "scorpio_scorpio": {
+      "sign1": "Scorpio",
+      "sign2": "Scorpio",
+      "score": 86,
+      "description": "Scorpio with Scorpio share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared water energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "sagittarius_sagittarius": {
+      "sign1": "Sagittarius",
+      "sign2": "Sagittarius",
+      "score": 89,
+      "description": "Sagittarius with Sagittarius share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared fire energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "capricorn_capricorn": {
+      "sign1": "Capricorn",
+      "sign2": "Capricorn",
+      "score": 87,
+      "description": "Capricorn with Capricorn share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared earth energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aquarius_aquarius": {
+      "sign1": "Aquarius",
+      "sign2": "Aquarius",
+      "score": 89,
+      "description": "Aquarius with Aquarius share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared air energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "pisces_pisces": {
+      "sign1": "Pisces",
+      "sign2": "Pisces",
+      "score": 92,
+      "description": "Pisces with Pisces share deep mutual understanding and similar rhythms \u2014 stable but may need variety.",
+      "bullets": [
+        "Shared water energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_taurus": {
+      "sign1": "Aries",
+      "sign2": "Taurus",
+      "score": 62,
+      "description": "Aries brings drive while Taurus offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (fire vs earth) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_gemini": {
+      "sign1": "Aries",
+      "sign2": "Gemini",
+      "score": 77,
+      "description": "Aries sparks Gemini's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (fire vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_cancer": {
+      "sign1": "Aries",
+      "sign2": "Cancer",
+      "score": 57,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Aries and Cancer connect.",
+      "bullets": [
+        "Different styles (fire vs water) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_leo": {
+      "sign1": "Aries",
+      "sign2": "Leo",
+      "score": 90,
+      "description": "Aries and Leo naturally understand each other; their shared fire energy supports harmony.",
+      "bullets": [
+        "Shared fire energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_virgo": {
+      "sign1": "Aries",
+      "sign2": "Virgo",
+      "score": 72,
+      "description": "Aries brings drive while Virgo offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (fire vs earth) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_libra": {
+      "sign1": "Aries",
+      "sign2": "Libra",
+      "score": 87,
+      "description": "Aries sparks Libra's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (fire vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_scorpio": {
+      "sign1": "Aries",
+      "sign2": "Scorpio",
+      "score": 58,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Aries and Scorpio connect.",
+      "bullets": [
+        "Different styles (fire vs water) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_sagittarius": {
+      "sign1": "Aries",
+      "sign2": "Sagittarius",
+      "score": 87,
+      "description": "Aries and Sagittarius naturally understand each other; their shared fire energy supports harmony.",
+      "bullets": [
+        "Shared fire energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_capricorn": {
+      "sign1": "Aries",
+      "sign2": "Capricorn",
+      "score": 65,
+      "description": "Aries brings drive while Capricorn offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (fire vs earth) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_aquarius": {
+      "sign1": "Aries",
+      "sign2": "Aquarius",
+      "score": 79,
+      "description": "Aries sparks Aquarius's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (fire vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aries_pisces": {
+      "sign1": "Aries",
+      "sign2": "Pisces",
+      "score": 57,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Aries and Pisces connect.",
+      "bullets": [
+        "Different styles (fire vs water) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_gemini": {
+      "sign1": "Taurus",
+      "sign2": "Gemini",
+      "score": 68,
+      "description": "Taurus's ideas meet Gemini's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (earth vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_cancer": {
+      "sign1": "Taurus",
+      "sign2": "Cancer",
+      "score": 80,
+      "description": "Taurus's grounding nature supports Cancer's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (earth vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_leo": {
+      "sign1": "Taurus",
+      "sign2": "Leo",
+      "score": 71,
+      "description": "Taurus brings drive while Leo offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (earth vs fire) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_virgo": {
+      "sign1": "Taurus",
+      "sign2": "Virgo",
+      "score": 82,
+      "description": "Taurus and Virgo naturally understand each other; their shared earth energy supports harmony.",
+      "bullets": [
+        "Shared earth energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_libra": {
+      "sign1": "Taurus",
+      "sign2": "Libra",
+      "score": 67,
+      "description": "Taurus's ideas meet Libra's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (earth vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_scorpio": {
+      "sign1": "Taurus",
+      "sign2": "Scorpio",
+      "score": 81,
+      "description": "Taurus's grounding nature supports Scorpio's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (earth vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_sagittarius": {
+      "sign1": "Taurus",
+      "sign2": "Sagittarius",
+      "score": 68,
+      "description": "Taurus brings drive while Sagittarius offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (earth vs fire) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_capricorn": {
+      "sign1": "Taurus",
+      "sign2": "Capricorn",
+      "score": 86,
+      "description": "Taurus and Capricorn naturally understand each other; their shared earth energy supports harmony.",
+      "bullets": [
+        "Shared earth energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_aquarius": {
+      "sign1": "Taurus",
+      "sign2": "Aquarius",
+      "score": 70,
+      "description": "Taurus's ideas meet Aquarius's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (earth vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "taurus_pisces": {
+      "sign1": "Taurus",
+      "sign2": "Pisces",
+      "score": 80,
+      "description": "Taurus's grounding nature supports Pisces's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (earth vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_cancer": {
+      "sign1": "Gemini",
+      "sign2": "Cancer",
+      "score": 66,
+      "description": "Curious and compassionate \u2014 Gemini brings perspective while Cancer brings feeling.",
+      "bullets": [
+        "Different styles (air vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_leo": {
+      "sign1": "Gemini",
+      "sign2": "Leo",
+      "score": 86,
+      "description": "Gemini sparks Leo's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (air vs fire) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_virgo": {
+      "sign1": "Gemini",
+      "sign2": "Virgo",
+      "score": 67,
+      "description": "Gemini's ideas meet Virgo's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (air vs earth) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_libra": {
+      "sign1": "Gemini",
+      "sign2": "Libra",
+      "score": 85,
+      "description": "Gemini and Libra naturally understand each other; their shared air energy supports harmony.",
+      "bullets": [
+        "Shared air energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_scorpio": {
+      "sign1": "Gemini",
+      "sign2": "Scorpio",
+      "score": 67,
+      "description": "Curious and compassionate \u2014 Gemini brings perspective while Scorpio brings feeling.",
+      "bullets": [
+        "Different styles (air vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_sagittarius": {
+      "sign1": "Gemini",
+      "sign2": "Sagittarius",
+      "score": 83,
+      "description": "Gemini sparks Sagittarius's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (air vs fire) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_capricorn": {
+      "sign1": "Gemini",
+      "sign2": "Capricorn",
+      "score": 71,
+      "description": "Gemini's ideas meet Capricorn's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (air vs earth) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_aquarius": {
+      "sign1": "Gemini",
+      "sign2": "Aquarius",
+      "score": 88,
+      "description": "Gemini and Aquarius naturally understand each other; their shared air energy supports harmony.",
+      "bullets": [
+        "Shared air energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "gemini_pisces": {
+      "sign1": "Gemini",
+      "sign2": "Pisces",
+      "score": 66,
+      "description": "Curious and compassionate \u2014 Gemini brings perspective while Pisces brings feeling.",
+      "bullets": [
+        "Different styles (air vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_leo": {
+      "sign1": "Cancer",
+      "sign2": "Leo",
+      "score": 66,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Cancer and Leo connect.",
+      "bullets": [
+        "Different styles (water vs fire) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_virgo": {
+      "sign1": "Cancer",
+      "sign2": "Virgo",
+      "score": 79,
+      "description": "Cancer's grounding nature supports Virgo's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (water vs earth) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_libra": {
+      "sign1": "Cancer",
+      "sign2": "Libra",
+      "score": 65,
+      "description": "Curious and compassionate \u2014 Cancer brings perspective while Libra brings feeling.",
+      "bullets": [
+        "Different styles (water vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_scorpio": {
+      "sign1": "Cancer",
+      "sign2": "Scorpio",
+      "score": 85,
+      "description": "Cancer and Scorpio naturally understand each other; their shared water energy supports harmony.",
+      "bullets": [
+        "Shared water energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_sagittarius": {
+      "sign1": "Cancer",
+      "sign2": "Sagittarius",
+      "score": 63,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Cancer and Sagittarius connect.",
+      "bullets": [
+        "Different styles (water vs fire) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_capricorn": {
+      "sign1": "Cancer",
+      "sign2": "Capricorn",
+      "score": 83,
+      "description": "Cancer's grounding nature supports Capricorn's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (water vs earth) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_aquarius": {
+      "sign1": "Cancer",
+      "sign2": "Aquarius",
+      "score": 68,
+      "description": "Curious and compassionate \u2014 Cancer brings perspective while Aquarius brings feeling.",
+      "bullets": [
+        "Different styles (water vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "cancer_pisces": {
+      "sign1": "Cancer",
+      "sign2": "Pisces",
+      "score": 84,
+      "description": "Cancer and Pisces naturally understand each other; their shared water energy supports harmony.",
+      "bullets": [
+        "Shared water energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "leo_virgo": {
+      "sign1": "Leo",
+      "sign2": "Virgo",
+      "score": 70,
+      "description": "Leo brings drive while Virgo offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (fire vs earth) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "leo_libra": {
+      "sign1": "Leo",
+      "sign2": "Libra",
+      "score": 85,
+      "description": "Leo sparks Libra's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (fire vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "leo_scorpio": {
+      "sign1": "Leo",
+      "sign2": "Scorpio",
+      "score": 67,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Leo and Scorpio connect.",
+      "bullets": [
+        "Different styles (fire vs water) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "leo_sagittarius": {
+      "sign1": "Leo",
+      "sign2": "Sagittarius",
+      "score": 85,
+      "description": "Leo and Sagittarius naturally understand each other; their shared fire energy supports harmony.",
+      "bullets": [
+        "Shared fire energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "leo_capricorn": {
+      "sign1": "Leo",
+      "sign2": "Capricorn",
+      "score": 63,
+      "description": "Leo brings drive while Capricorn offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (fire vs earth) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "leo_aquarius": {
+      "sign1": "Leo",
+      "sign2": "Aquarius",
+      "score": 77,
+      "description": "Leo sparks Aquarius's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (fire vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "leo_pisces": {
+      "sign1": "Leo",
+      "sign2": "Pisces",
+      "score": 66,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Leo and Pisces connect.",
+      "bullets": [
+        "Different styles (fire vs water) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "virgo_libra": {
+      "sign1": "Virgo",
+      "sign2": "Libra",
+      "score": 77,
+      "description": "Virgo's ideas meet Libra's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (earth vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "virgo_scorpio": {
+      "sign1": "Virgo",
+      "sign2": "Scorpio",
+      "score": 80,
+      "description": "Virgo's grounding nature supports Scorpio's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (earth vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "virgo_sagittarius": {
+      "sign1": "Virgo",
+      "sign2": "Sagittarius",
+      "score": 67,
+      "description": "Virgo brings drive while Sagittarius offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (earth vs fire) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "virgo_capricorn": {
+      "sign1": "Virgo",
+      "sign2": "Capricorn",
+      "score": 85,
+      "description": "Virgo and Capricorn naturally understand each other; their shared earth energy supports harmony.",
+      "bullets": [
+        "Shared earth energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "virgo_aquarius": {
+      "sign1": "Virgo",
+      "sign2": "Aquarius",
+      "score": 69,
+      "description": "Virgo's ideas meet Aquarius's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (earth vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "virgo_pisces": {
+      "sign1": "Virgo",
+      "sign2": "Pisces",
+      "score": 79,
+      "description": "Virgo's grounding nature supports Pisces's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (earth vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "libra_scorpio": {
+      "sign1": "Libra",
+      "sign2": "Scorpio",
+      "score": 66,
+      "description": "Curious and compassionate \u2014 Libra brings perspective while Scorpio brings feeling.",
+      "bullets": [
+        "Different styles (air vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "libra_sagittarius": {
+      "sign1": "Libra",
+      "sign2": "Sagittarius",
+      "score": 82,
+      "description": "Libra sparks Sagittarius's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (air vs fire) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "libra_capricorn": {
+      "sign1": "Libra",
+      "sign2": "Capricorn",
+      "score": 70,
+      "description": "Libra's ideas meet Capricorn's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (air vs earth) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "libra_aquarius": {
+      "sign1": "Libra",
+      "sign2": "Aquarius",
+      "score": 87,
+      "description": "Libra and Aquarius naturally understand each other; their shared air energy supports harmony.",
+      "bullets": [
+        "Shared air energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "libra_pisces": {
+      "sign1": "Libra",
+      "sign2": "Pisces",
+      "score": 65,
+      "description": "Curious and compassionate \u2014 Libra brings perspective while Pisces brings feeling.",
+      "bullets": [
+        "Different styles (air vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "scorpio_sagittarius": {
+      "sign1": "Scorpio",
+      "sign2": "Sagittarius",
+      "score": 64,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Scorpio and Sagittarius connect.",
+      "bullets": [
+        "Different styles (water vs fire) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "scorpio_capricorn": {
+      "sign1": "Scorpio",
+      "sign2": "Capricorn",
+      "score": 84,
+      "description": "Scorpio's grounding nature supports Capricorn's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (water vs earth) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "scorpio_aquarius": {
+      "sign1": "Scorpio",
+      "sign2": "Aquarius",
+      "score": 69,
+      "description": "Curious and compassionate \u2014 Scorpio brings perspective while Aquarius brings feeling.",
+      "bullets": [
+        "Different styles (water vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "scorpio_pisces": {
+      "sign1": "Scorpio",
+      "sign2": "Pisces",
+      "score": 85,
+      "description": "Scorpio and Pisces naturally understand each other; their shared water energy supports harmony.",
+      "bullets": [
+        "Shared water energy creates mutual understanding.",
+        "May need novelty to avoid feeling too predictable.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "sagittarius_capricorn": {
+      "sign1": "Sagittarius",
+      "sign2": "Capricorn",
+      "score": 71,
+      "description": "Sagittarius brings drive while Capricorn offers stability \u2014 growth needs patience.",
+      "bullets": [
+        "Different styles (fire vs earth) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "sagittarius_aquarius": {
+      "sign1": "Sagittarius",
+      "sign2": "Aquarius",
+      "score": 85,
+      "description": "Sagittarius sparks Aquarius's ideas \u2014 exciting, social, and fast-paced.",
+      "bullets": [
+        "Different styles (fire vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "sagittarius_pisces": {
+      "sign1": "Sagittarius",
+      "sign2": "Pisces",
+      "score": 63,
+      "description": "Passionate but emotionally complex \u2014 balance and empathy help Sagittarius and Pisces connect.",
+      "bullets": [
+        "Different styles (fire vs water) can complement each other.",
+        "Watch for clashes in pace and emotional needs.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "capricorn_aquarius": {
+      "sign1": "Capricorn",
+      "sign2": "Aquarius",
+      "score": 73,
+      "description": "Capricorn's ideas meet Aquarius's practicality \u2014 productive if they respect differences.",
+      "bullets": [
+        "Different styles (earth vs air) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "capricorn_pisces": {
+      "sign1": "Capricorn",
+      "sign2": "Pisces",
+      "score": 83,
+      "description": "Capricorn's grounding nature supports Pisces's emotions \u2014 nurturing and steady.",
+      "bullets": [
+        "Different styles (earth vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    },
+    "aquarius_pisces": {
+      "sign1": "Aquarius",
+      "sign2": "Pisces",
+      "score": 68,
+      "description": "Curious and compassionate \u2014 Aquarius brings perspective while Pisces brings feeling.",
+      "bullets": [
+        "Different styles (air vs water) can complement each other.",
+        "Requires clear communication and mutual respect.",
+        "Focus on shared goals and patience to grow together."
+      ]
+    }
+  }
+}

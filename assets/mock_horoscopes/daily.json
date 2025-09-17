@@ -1,0 +1,24 @@
+{
+  "aries": {
+    "dateRange": "Mar 21 - Apr 19",
+    "daily": {
+      "text": "Today is a great day to start something new. Trust your instincts.",
+      "sentiment": {
+        "love": 0.7,
+        "career": 0.6,
+        "health": 0.8
+      }
+    }
+  },
+  "taurus": {
+    "dateRange": "Apr 20 - May 20",
+    "daily": {
+      "text": "Patience will pay off. Avoid impulsive spending.",
+      "sentiment": {
+        "love": 0.6,
+        "career": 0.7,
+        "health": 0.7
+      }
+    }
+  }
+}

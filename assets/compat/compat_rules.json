@@ -1,0 +1,18 @@
+{
+  "pairings": {
+    "aries-taurus": {
+      "base": 50,
+      "notes": [
+        "Eager vs steady",
+        "Good chemistry with effort"
+      ]
+    },
+    "aries-aries": {
+      "base": 80,
+      "notes": [
+        "High energy match",
+        "May clash without compromise"
+      ]
+    }
+  }
+}
